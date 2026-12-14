@@ -1042,28 +1042,17 @@ section.block > h2.section-title {
 }
 
 /* ---------- Teaching: course-card index ---------- */
-.teaching-tabs:not([hidden]) {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 1.8rem;
-  margin-top: 1.6rem;
+.teaching-role {
+  margin-top: 2.8rem;
 }
 
-.teaching-tabs button {
-  padding: 0.9rem 0.2rem;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  background: none;
-  color: var(--ink-soft);
-  font: inherit;
-  font-size: 1.5rem;
-  font-weight: 600;
-  cursor: pointer;
+.teaching-role h3 {
+  margin: 0;
+  color: var(--ink-deep);
+  font-size: clamp(2.2rem, 3vw, 2.8rem);
 }
 
-.teaching-tabs button:hover,
-.teaching-tabs button[aria-selected="true"] { color: var(--accent); }
-.teaching-tabs button[aria-selected="true"] { border-bottom-color: var(--accent); }
+.teaching-role .teaching-grid { margin-top: 1.4rem; }
 
 .teaching-grid {
   display: grid;
@@ -1108,7 +1097,7 @@ section.block > h2.section-title {
 .teaching-card-number { color: var(--ink-faint); }
 .teaching-card-term { color: var(--accent); text-align: right; }
 
-.teaching-card-body h3 {
+.teaching-card-body :is(h3, h4) {
   margin: 0;
   color: var(--ink-deep);
   font-size: 2.3rem;
@@ -1118,8 +1107,8 @@ section.block > h2.section-title {
   transition: color 0.18s ease;
 }
 
-.teaching-card:hover .teaching-card-body h3 { color: var(--accent); }
-.teaching-card-body h3 a { color: inherit; }
+.teaching-card:hover .teaching-card-body :is(h3, h4) { color: var(--accent); }
+.teaching-card-body :is(h3, h4) a { color: inherit; }
 
 .teaching-card-institution {
   margin: 0.9rem 0 0;
@@ -1152,7 +1141,7 @@ section.block > h2.section-title {
   .teaching-card-compact,
   .teaching-resource-card { min-height: 0; padding: 2.3rem; }
   .teaching-card-meta { margin-bottom: 2.4rem; }
-  .teaching-card-body h3 { font-size: 2.1rem; }
+  .teaching-card-body :is(h3, h4) { font-size: 2.1rem; }
 }
 
 /* ---------- CV items ---------- */
