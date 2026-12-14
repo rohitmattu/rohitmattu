@@ -1042,6 +1042,29 @@ section.block > h2.section-title {
 }
 
 /* ---------- Teaching: course-card index ---------- */
+.teaching-tabs:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.8rem;
+  margin-top: 1.6rem;
+}
+
+.teaching-tabs button {
+  padding: 0.9rem 0.2rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.teaching-tabs button:hover,
+.teaching-tabs button[aria-selected="true"] { color: var(--accent); }
+.teaching-tabs button[aria-selected="true"] { border-bottom-color: var(--accent); }
+
 .teaching-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));

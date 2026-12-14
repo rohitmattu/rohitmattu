@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=54" />
+<link rel="stylesheet" href="styles.css?v=55" />
 <script src="site.js?v=43"></script>
 </head>
 <body>
@@ -53,44 +53,54 @@
       <h2 id="teaching-experience-title">Teaching experience</h2>
       <span>03 terms</span>
     </header>
-    <ol class="teaching-grid">
-      <li class="teaching-card">
-        <div class="teaching-card-meta">
-          <span class="teaching-card-number" aria-hidden="true">01</span>
-          <span class="teaching-card-term">Fall 2026</span>
-        </div>
-        <div class="teaching-card-body">
-          <h3>Data Analytics for Finance (CA09)</h3>
-          <p class="teaching-card-institution"><strong>London Business School</strong> · Masters in Financial Analysis (MFA)</p>
-          <p class="teaching-card-description">Jointly taught with <a href="https://www.london.edu/faculty-and-research/faculty-profiles/h/helen-wang" target="_blank" rel="noopener">Helen Wang</a>.</p>
-        </div>
-        <span class="teaching-card-role accent">Co-instructor</span>
-      </li>
-      <li class="teaching-card">
-        <div class="teaching-card-meta">
-          <span class="teaching-card-number" aria-hidden="true">02</span>
-          <span class="teaching-card-term">Fall 2025</span>
-        </div>
-        <div class="teaching-card-body">
-          <h3>ERP Workflow and Business Process Reengineering</h3>
-          <p class="teaching-card-institution"><strong>IIM Calcutta</strong> · PGPEX-VLM</p>
-          <p class="teaching-card-description">Instructor: Prof. Debashis Saha.</p>
-        </div>
-        <span class="teaching-card-role accent">Teaching Assistant</span>
-      </li>
-      <li class="teaching-card">
-        <div class="teaching-card-meta">
-          <span class="teaching-card-number" aria-hidden="true">03</span>
-          <span class="teaching-card-term">Fall 2024</span>
-        </div>
-        <div class="teaching-card-body">
-          <h3>ERP Workflow and Business Process Reengineering</h3>
-          <p class="teaching-card-institution"><strong>IIM Calcutta</strong> · PGPEX-VLM</p>
-          <p class="teaching-card-description">Instructor: Prof. Debashis Saha.</p>
-        </div>
-        <span class="teaching-card-role accent">Teaching Assistant</span>
-      </li>
-    </ol>
+    <div class="teaching-tabs" role="tablist" aria-label="Teaching roles" hidden>
+      <button id="course-instructor-tab" type="button" role="tab" aria-controls="course-instructor-panel" aria-selected="true">Course Instructor</button>
+      <button id="teaching-assistant-tab" type="button" role="tab" aria-controls="teaching-assistant-panel" aria-selected="false" tabindex="-1">Teaching Assistant</button>
+    </div>
+    <div id="course-instructor-panel">
+      <ol class="teaching-grid">
+        <li class="teaching-card">
+          <div class="teaching-card-meta">
+            <span class="teaching-card-number" aria-hidden="true">01</span>
+            <span class="teaching-card-term">Fall 2026</span>
+          </div>
+          <div class="teaching-card-body">
+            <h3>Data Analytics for Finance (CA09)</h3>
+            <p class="teaching-card-institution"><strong>London Business School</strong> · Masters in Financial Analysis (MFA)</p>
+            <p class="teaching-card-description">Jointly taught with <a href="https://www.london.edu/faculty-and-research/faculty-profiles/h/helen-wang" target="_blank" rel="noopener">Helen Wang</a>.</p>
+          </div>
+          <span class="teaching-card-role accent">Co-instructor</span>
+        </li>
+      </ol>
+    </div>
+    <div id="teaching-assistant-panel">
+      <ol class="teaching-grid">
+        <li class="teaching-card">
+          <div class="teaching-card-meta">
+            <span class="teaching-card-number" aria-hidden="true">01</span>
+            <span class="teaching-card-term">Fall 2025</span>
+          </div>
+          <div class="teaching-card-body">
+            <h3>ERP Workflow and Business Process Reengineering</h3>
+            <p class="teaching-card-institution"><strong>IIM Calcutta</strong> · PGPEX-VLM</p>
+            <p class="teaching-card-description">Instructor: Prof. Debashis Saha.</p>
+          </div>
+          <span class="teaching-card-role accent">Teaching Assistant</span>
+        </li>
+        <li class="teaching-card">
+          <div class="teaching-card-meta">
+            <span class="teaching-card-number" aria-hidden="true">02</span>
+            <span class="teaching-card-term">Fall 2024</span>
+          </div>
+          <div class="teaching-card-body">
+            <h3>ERP Workflow and Business Process Reengineering</h3>
+            <p class="teaching-card-institution"><strong>IIM Calcutta</strong> · PGPEX-VLM</p>
+            <p class="teaching-card-description">Instructor: Prof. Debashis Saha.</p>
+          </div>
+          <span class="teaching-card-role accent">Teaching Assistant</span>
+        </li>
+      </ol>
+    </div>
   </section>
 
   <section class="teaching-section reveal" aria-labelledby="teaching-training-title">
@@ -130,6 +140,47 @@
   <span>© 2026 Rohit Mattu</span>
   <span>Last updated December 2026</span>
 </footer>
+
+<script>
+  (() => {
+    const tablist = document.querySelector('.teaching-tabs');
+    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+    const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+
+    function selectTab(selectedIndex) {
+      tabs.forEach((tab, index) => {
+        const selected = index === selectedIndex;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        panels[index].hidden = !selected;
+      });
+    }
+
+    tabs.forEach((tab, index) => {
+      const panel = panels[index];
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', tab.id);
+      panel.tabIndex = 0;
+      tab.addEventListener('click', () => selectTab(index));
+      tab.addEventListener('keydown', event => {
+        let next;
+        switch (event.key) {
+          case 'ArrowLeft': next = (index - 1 + tabs.length) % tabs.length; break;
+          case 'ArrowRight': next = (index + 1) % tabs.length; break;
+          case 'Home': next = 0; break;
+          case 'End': next = tabs.length - 1; break;
+          default: return;
+        }
+        event.preventDefault();
+        selectTab(next);
+        tabs[next].focus();
+      });
+    });
+
+    selectTab(0);
+    tablist.hidden = false;
+  })();
+</script>
 
 </body>
 </html>
