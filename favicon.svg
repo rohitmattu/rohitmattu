@@ -2,10 +2,10 @@
   <style>
     text { font: 700 52px 'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
     .r { fill: #000000; }
-    .d { fill: #0600fe; }
+    .d { fill: #1955F3; }
     @media (prefers-color-scheme: dark) {
       .r { fill: #ffffff; }
-      .d { fill: #8a93ff; }
+      .d { fill: #6189FE; }
     }
   </style>
   <text x="6" y="50" class="r">R</text>
