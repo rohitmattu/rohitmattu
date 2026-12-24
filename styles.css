@@ -1515,3 +1515,50 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
   line-height: 1.6;
   max-width: 60ch;
 }
+
+/* ---------- Cookie consent (analytics opt-in, injected by site.js) ----------
+   Same rules as everywhere: sharp corners, hairline border, one accent. */
+.consent {
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  z-index: 1000;
+  max-width: 420px;
+  padding: 1.6rem 1.8rem;
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--rule-strong);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  font-family: var(--font-body);
+  font-size: 1.35rem;
+  line-height: 1.5;
+}
+.consent p { margin: 0 0 1.2rem; color: var(--ink-soft); }
+.consent-actions { display: flex; gap: 0.8rem; justify-content: flex-end; }
+.consent-btn {
+  font: 500 1.3rem/1 var(--font-body);
+  padding: 0.8rem 1.4rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+.consent-btn:hover { border-color: var(--ink); }
+.consent-btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.consent-btn-primary:hover { border-color: var(--accent); filter: brightness(1.08); }
+.consent-btn:focus-visible, .consent-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.consent-link {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.consent-link:hover { color: var(--accent); }
+@media (max-width: 640px) {
+  .consent { left: 12px; right: 12px; bottom: 12px; max-width: none; }
+}

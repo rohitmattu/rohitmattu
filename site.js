@@ -134,3 +134,83 @@
     init();
   }
 })();
+
+// Visitor analytics (Google Analytics 4), opt-in only.
+// Nothing loads and no cookie is set until the visitor clicks "Accept".
+// The choice is remembered in localStorage; "Cookie settings" in the footer reopens the banner.
+(function () {
+  var GA_ID = 'G-HHFSV57Z8S';
+  var KEY = 'analytics-consent';
+  var loaded = false;
+
+  function loadGA() {
+    if (loaded) return;
+    loaded = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', GA_ID);
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+  }
+
+  function clearGACookies() {
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (/^_ga/.test(name)) {
+        ['', location.hostname, '.' + location.hostname, '.github.io'].forEach(function (d) {
+          document.cookie = name + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
+        });
+      }
+    });
+  }
+
+  var banner;
+  function hideBanner() { if (banner) { banner.remove(); banner = null; } }
+  function choose(v) {
+    try { localStorage.setItem(KEY, v); } catch (e) {}
+    hideBanner();
+    if (v === 'granted') loadGA();
+    else { clearGACookies(); if (loaded) location.reload(); }
+  }
+  function showBanner() {
+    if (banner) return;
+    banner = document.createElement('div');
+    banner.className = 'consent';
+    banner.setAttribute('role', 'region');
+    banner.setAttribute('aria-label', 'Cookie consent');
+    banner.innerHTML =
+      '<p>This site uses Google Analytics cookies to count visits and see roughly where visitors are from. ' +
+      'Nothing is collected unless you accept.</p>' +
+      '<div class="consent-actions">' +
+      '<button type="button" class="consent-btn" data-c="denied">Decline</button>' +
+      '<button type="button" class="consent-btn consent-btn-primary" data-c="granted">Accept</button>' +
+      '</div>';
+    banner.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-c]');
+      if (b) choose(b.getAttribute('data-c'));
+    });
+    document.body.appendChild(banner);
+  }
+
+  var stored = null;
+  try { stored = localStorage.getItem(KEY); } catch (e) {}
+  if (stored === 'granted') loadGA();
+
+  function initUI() {
+    var foot = document.querySelector('footer.site-foot');
+    if (foot) {
+      var link = document.createElement('button');
+      link.type = 'button';
+      link.className = 'consent-link';
+      link.textContent = 'Cookie settings';
+      link.addEventListener('click', showBanner);
+      foot.appendChild(link);
+    }
+    if (stored !== 'granted' && stored !== 'denied') showBanner();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initUI);
+  else initUI();
+})();
