@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css?v=71" />
-<script src="site.js?v=45"></script>
+<script src="site.js?v=46"></script>
 </head>
 <body>
 
@@ -281,6 +281,7 @@
       var supported = b.getAttribute('data-download') === 'supported' && amount;
       record(supported ? '₹' + amount + ' (says paid)' : 'none');
       if (window.gtag) gtag('event', 'claude_desk_download', { support: supported ? 'INR ' + amount : 'none' });
+      if (window.goatcounter && window.goatcounter.count) goatcounter.count({ path: 'claude-desk-download', title: 'Claude Desk download', event: true });
       var a = document.createElement('a');
       a.href = DMG; a.download = ''; document.body.appendChild(a); a.click(); a.remove();
       show(3);
