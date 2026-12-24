@@ -1260,14 +1260,12 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
 
 .tool-feature-label {
   display: block;
-  padding-top: 0.35rem;
   color: var(--accent);
-  font-family: var(--font-mono);
-  font-size: 1.2rem;
-  font-weight: 500;
-  line-height: 1.5;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
 }
 
 .tool-specs { margin: 3.2rem 0 0; }
@@ -1279,20 +1277,17 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
 }
 .tool-specs dt {
   color: var(--ink-faint);
-  font-family: var(--font-mono);
-  font-size: 1.15rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  padding-top: 0.35rem;
+  font-family: var(--font-body);
+  font-size: 1.5rem;
+  font-weight: 600;
 }
 .tool-specs dd { margin: 0; font-size: 1.6rem; }
 
 .tool-note {
   margin: 2.4rem 0 0;
   color: var(--ink-faint);
-  font-family: var(--font-mono);
-  font-size: 1.15rem;
+  font-family: var(--font-body);
+  font-size: 1.35rem;
   line-height: 1.6;
 }
 
@@ -1323,11 +1318,9 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
 .tool-steps li {
   white-space: nowrap;
   color: var(--ink-faint);
-  font-family: var(--font-mono);
-  font-size: 1.05rem;
+  font-family: var(--font-body);
+  font-size: 1.35rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 .tool-steps li.is-current { color: var(--accent); }
 .tool-steps li.is-done { color: var(--ink-deep); }
@@ -1337,11 +1330,9 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
   display: block;
   margin-bottom: 0.6rem;
   color: var(--ink-soft);
-  font-family: var(--font-mono);
-  font-size: 1.15rem;
+  font-family: var(--font-body);
+  font-size: 1.45rem;
   font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
 }
 .tool-field input {
   width: 100%;
@@ -1377,11 +1368,10 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
   border-radius: 0;
   background: transparent;
   color: var(--ink-deep);
-  font-family: var(--font-mono);
-  font-size: 1.2rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-family: var(--font-body);
+  font-size: 1.55rem;
+  font-weight: 600;
+  letter-spacing: 0;
   cursor: pointer;
   transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
 }
@@ -1415,8 +1405,8 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
 }
 .tool-upi-id { margin: 0.6rem 0 1rem; color: var(--ink-soft); font-size: 1.4rem; line-height: 1.5; overflow-wrap: anywhere; }
 .tool-upi code, .tool-install code, .tool-thanks code {
-  font-family: var(--font-mono);
-  font-size: 0.9em;
+  font-family: var(--font-body);
+  font-weight: 600;
   color: var(--ink-deep);
 }
 .tool-upi-link { font-weight: 500; font-size: 1.5rem; }
@@ -1456,9 +1446,9 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
   border-radius: 0;
   background: transparent;
   color: var(--ink-deep);
-  font-family: var(--font-mono);
-  font-size: 1.3rem;
-  font-weight: 500;
+  font-family: var(--font-body);
+  font-size: 1.55rem;
+  font-weight: 600;
   cursor: pointer;
   transition: color 0.18s ease, background-color 0.18s ease;
 }
@@ -1485,10 +1475,8 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
 .tool-cta .tool-btn-primary { width: auto; padding: 1.35rem 2.6rem; }
 .tool-cta span {
   color: var(--ink-faint);
-  font-family: var(--font-mono);
-  font-size: 1.15rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-family: var(--font-body);
+  font-size: 1.45rem;
 }
 .tool-download-sub {
   margin: -1.2rem 0 2rem;
@@ -1504,3 +1492,14 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
   aspect-ratio: 1600 / 840;
   background: #f1ecfb;               /* the video's own pastel lavender, so loading never flashes */
 }
+
+
+/* Tools page: the section-head tag in the site's body font (other pages keep their mono labels) */
+.tools-page .teaching-section-head > span {
+  font-family: var(--font-body);
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.tool-upi .tool-feature-label { font-size: 1.5rem; }
