@@ -1,11 +1,11 @@
 /* ============================================================
    Design system
-   Type      — Inter Tight (display) · Inter (body and small uppercase labels)
+   Type     : Inter Tight (display) · Inter (body and small uppercase labels)
                [after brianjabarian.org's Neue Haas Grotesk pairing]
-   Color     — near-black ink on white, one blue accent (#1955F3),
+   Color    : near-black ink on white, one blue accent (#1955F3),
                hairline rules (#e3e4e8)  [brianjabarian.org]
-   Frame     — hairline section dividers + small mono eyebrows  [auyonsiddiq.com]
-   Motion    — staggered hero glide: hello ↓ · name ↑ · photo ←  [chu-li.me]
+   Frame    : hairline section dividers + small mono eyebrows  [auyonsiddiq.com]
+   Motion   : staggered hero glide: hello ↓ · name ↑ · photo ←  [chu-li.me]
    ============================================================ */
 
 :root {
@@ -61,7 +61,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  /* The hero scroll-drift translates text past the right edge —
+  /* The hero scroll-drift translates text past the right edge:
      clip it so it never creates a horizontal scrollbar */
   overflow-x: clip;
 }
@@ -104,7 +104,7 @@ p {
 em, i, cite, dfn { font-style: normal; }
 strong, b { font-weight: 600; color: var(--ink-deep); }
 
-/* Small mono label — the site's recurring micro-texture */
+/* Small mono label: the site's recurring micro-texture */
 .mono-label {
   font-family: var(--font-label);
   font-size: 1.25rem;
@@ -242,7 +242,7 @@ main a:hover {
   letter-spacing: -0.01em;
   color: var(--ink-soft);
   margin: 0 0 1.2rem 0.2rem;
-  /* Scroll drift — composes with the entrance animation's transform */
+  /* Scroll drift: composes with the entrance animation's transform */
   translate: var(--hello-shift, 0px) 0;
 }
 
@@ -299,7 +299,7 @@ main a:hover {
   aspect-ratio: 1 / 1;
   display: block;
   object-fit: cover;
-  /* Circular portrait — sanctioned exception to the sharp-corner rule;
+  /* Circular portrait: sanctioned exception to the sharp-corner rule;
      echoes the site's other circles (globe, dots) */
   border-radius: 50%;
 }
@@ -321,7 +321,7 @@ html[data-theme="dark"] .headshot { filter: brightness(0.92); }
 
 /* ---------- Hero entrance (chu-li.me glide) ----------
    hello glides down · name glides up · photo slides in from
-   the right · meta and links rise — staggered, soft ease.   */
+   the right · meta and links rise: staggered, soft ease.   */
 html.js [data-intro] {
   opacity: 0;
   animation: 0.95s cubic-bezier(0.16, 1, 0.3, 1) both;
@@ -412,7 +412,7 @@ section.block > h2.section-title {
   .about-grid { grid-template-columns: 1fr; gap: 2.8rem; }
 }
 
-/* Research-interests card (jasmineyang.marketing) — left-accent language,
+/* Research-interests card (jasmineyang.marketing): left-accent language,
    matching the conference detail card */
 .interests {
   border-left: 3px solid var(--accent);
@@ -554,7 +554,7 @@ section.block > h2.section-title {
   border-color: var(--accent);
 }
 
-/* Conference index — table of contents shown when no conference is selected.
+/* Conference index: table of contents shown when no conference is selected.
    Clicking a row selects it on the globe; the detail card replaces the list. */
 .conf-index {
   list-style: none;
@@ -1008,7 +1008,7 @@ section.block > h2.section-title {
   .teaching-philosophy p { font-size: 1.35rem; }
 }
 
-/* Redacted title segments — visual blank without screen-reader noise */
+/* Redacted title segments: visual blank without screen-reader noise */
 .redacted {
   display: inline-block;
   width: 12em;
@@ -1180,7 +1180,7 @@ footer.site-foot {
 }
 
 /* ---------- Scroll reveal ----------
-   Hidden only when JS is present (site.js adds html.js) —
+   Hidden only when JS is present (site.js adds html.js):
    without JS every section stays visible. */
 html.js .reveal {
   opacity: 0;
@@ -1211,7 +1211,7 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
    Productivity tools page (tools.html)
    Reuses the teaching masthead/section head. New pieces: cover figure,
    feature list, spec list, and the 3-step download panel. Sharp corners,
-   hairlines, mono micro-labels, one blue accent — same rules as everywhere.
+   hairlines, mono micro-labels, one blue accent: same rules as everywhere.
    ============================================================ */
 .nav-long { display: inline; }
 @media (max-width: 640px) { .nav-long { display: none; } }

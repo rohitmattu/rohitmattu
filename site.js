@@ -1,4 +1,4 @@
-// Theme toggle — persisted in localStorage
+// Theme toggle: persisted in localStorage
 (function () {
   // Progressive enhancement marker: scroll-reveal hiding only applies
   // when this class is present, so no-JS visitors see all content.
@@ -38,7 +38,7 @@
       }
     });
 
-    // Hero drift — "hello" and the name slide apart as you scroll.
+    // Hero drift: "hello" and the name slide apart as you scroll.
     // Steady state (scrollY = 0) keeps both exactly in their layout position.
     const hero = document.querySelector('.hero');
     const hello = document.querySelector('.hero-hello');
@@ -73,7 +73,7 @@
       if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', requestDrift);
     }
 
-    // News list — show/hide older items
+    // News list: show/hide older items
     const newsBtn = document.getElementById('news-toggle');
     const newsList = document.getElementById('news-list');
     if (newsBtn && newsList) {
@@ -88,7 +88,7 @@
       }
     }
 
-    // Reveal on scroll — with fallback for elements already in viewport
+    // Reveal on scroll: with fallback for elements already in viewport
     const els = document.querySelectorAll('.reveal');
     if (!('IntersectionObserver' in window)) {
       els.forEach(el => el.classList.add('in'));
