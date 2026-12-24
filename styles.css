@@ -1,6 +1,6 @@
 /* ============================================================
    Design system
-   Type      — Inter Tight (display) · Inter (body) · Roboto Mono (labels)
+   Type      — Inter Tight (display) · Inter (body and small uppercase labels)
                [after brianjabarian.org's Neue Haas Grotesk pairing]
    Color     — near-black ink on white, one blue accent (#1955F3),
                hairline rules (#e3e4e8)  [brianjabarian.org]
@@ -11,7 +11,8 @@
 :root {
   --font-display: "Inter Tight", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-mono: "Roboto Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  /* Small labels (eyebrows, dates, tags, statuses, buttons, footer): Inter, uppercase + tracked where styled. */
+  --font-label: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
 
   --bg: #ffffff;
   --ink: #1a1a1a;
@@ -105,7 +106,7 @@ strong, b { font-weight: 600; color: var(--ink-deep); }
 
 /* Small mono label — the site's recurring micro-texture */
 .mono-label {
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.25rem;
   font-weight: 500;
   letter-spacing: 0.16em;
@@ -355,7 +356,7 @@ section.block {
 }
 
 section.block > h2 {
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.25rem;
   font-weight: 500;
   letter-spacing: 0.18em;
@@ -367,7 +368,7 @@ section.block > h2 {
 /* Two-level header for major sections: mono eyebrow + display title */
 section.block > .eyebrow {
   display: block;
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.25rem;
   font-weight: 500;
   letter-spacing: 0.18em;
@@ -419,7 +420,7 @@ section.block > h2.section-title {
 }
 .interests .int-label {
   display: block;
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.2rem;
   font-weight: 500;
   letter-spacing: 0.16em;
@@ -451,7 +452,7 @@ section.block > h2.section-title {
 .news-item:last-child { border-bottom: none; }
 
 .news-date {
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   color: var(--ink-faint);
   font-size: 1.3rem;
   white-space: nowrap;
@@ -465,7 +466,7 @@ section.block > h2.section-title {
 
 .news-body .tag {
   display: inline-block;
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.1rem;
   font-weight: 500;
   letter-spacing: 0.14em;
@@ -482,7 +483,7 @@ section.block > h2.section-title {
 .news-more button {
   background: none;
   border: none;
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.3rem;
   color: var(--ink-soft);
   cursor: pointer;
@@ -520,7 +521,7 @@ section.block > h2.section-title {
   display: flex;
   gap: 2.4rem;
   margin-top: 1.2rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.25rem;
   color: var(--ink-soft);
 }
@@ -538,7 +539,7 @@ section.block > h2.section-title {
 .globe-browse {
   background: none;
   border: 1px solid var(--rule-strong);
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.25rem;
   font-weight: 500;
   letter-spacing: 0.08em;
@@ -591,7 +592,7 @@ section.block > h2.section-title {
 }
 .conf-index button:hover .ci-name { color: var(--accent); }
 .conf-index .ci-year {
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.25rem;
   color: var(--ink-faint);
 }
@@ -602,7 +603,7 @@ section.block > h2.section-title {
   border-left: 3px solid var(--accent);
 }
 .cd-status {
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.2rem;
   font-weight: 500;
   letter-spacing: 0.16em;
@@ -617,7 +618,7 @@ section.block > h2.section-title {
 .cd-row:last-of-type { padding-bottom: 0.4rem; }
 .cd-label {
   display: block;
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.15rem;
   font-weight: 500;
   letter-spacing: 0.14em;
@@ -642,7 +643,7 @@ section.block > h2.section-title {
 .cd-nav button {
   background: none;
   border: 1px solid var(--rule-strong);
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.2rem;
   font-weight: 500;
   letter-spacing: 0.08em;
@@ -656,7 +657,7 @@ section.block > h2.section-title {
   border-color: var(--accent);
 }
 .cd-count {
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.2rem;
   color: var(--ink-faint);
   flex: 1;
@@ -754,7 +755,7 @@ section.block > h2.section-title {
 .teaching-stats dt {
   margin-top: 1.2rem;
   color: var(--ink-faint);
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.2rem;
   font-weight: 500;
   line-height: 1.45;
@@ -773,7 +774,7 @@ section.block > h2.section-title {
   display: block;
   margin-bottom: 0.7rem;
   color: var(--ink-faint);
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.15rem;
   font-weight: 500;
   line-height: 1.4;
@@ -792,7 +793,7 @@ section.block > h2.section-title {
 .research-focus .research-note {
   margin-top: 1.2rem;
   color: var(--ink-faint);
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.2rem;
   line-height: 1.55;
 }
@@ -827,7 +828,7 @@ section.block > h2.section-title {
   flex: 0 0 auto;
   padding-bottom: 0.4rem;
   color: var(--ink-faint);
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.2rem;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -987,7 +988,7 @@ section.block > h2.section-title {
 .teaching-philosophy h2 {
   margin: 0 0 1rem;
   color: var(--ink-faint);
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.1rem;
   font-weight: 500;
   line-height: 1.4;
@@ -1074,7 +1075,7 @@ section.block > h2.section-title {
 .teaching-card-number,
 .teaching-card-term,
 .teaching-card-role {
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   font-size: 1.15rem;
   font-weight: 500;
   line-height: 1.45;
@@ -1163,7 +1164,7 @@ footer.site-foot {
   max-width: 1120px;
   margin: 7rem auto 0;
   padding: 2.6rem 40px 4rem;
-  font-family: var(--font-mono);
+  font-family: var(--font-label);
   color: var(--ink-faint);
   font-size: 1.25rem;
   display: flex;
