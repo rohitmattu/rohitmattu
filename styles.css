@@ -1502,5 +1502,5 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
   width: 100%;
   height: auto;
   aspect-ratio: 1600 / 840;
-  background: #0b1a52;               /* the video's own deep blue, so loading never flashes white */
+  background: #f1ecfb;               /* the video's own pastel lavender, so loading never flashes */
 }
