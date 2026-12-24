@@ -1205,3 +1205,270 @@ html[data-theme="dark"] ::selection { background: var(--accent); color: #101013;
   .hero-hello, .hero-name { translate: none; }
   * { animation: none !important; transition: none !important; }
 }
+
+/* ============================================================
+   Productivity tools page (tools.html)
+   Reuses the teaching masthead/section head. New pieces: cover figure,
+   feature list, spec list, and the 3-step download panel. Sharp corners,
+   hairlines, mono micro-labels, one blue accent — same rules as everywhere.
+   ============================================================ */
+.nav-long { display: inline; }
+@media (max-width: 640px) { .nav-long { display: none; } }
+
+.tool-cover {
+  margin: 3.2rem 0 0;
+  border: 1px solid var(--rule);
+}
+.tool-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tool-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+  gap: 6rem;
+  align-items: start;
+  padding: 4.8rem 0 2rem;
+}
+
+.tool-lede {
+  margin: 0 0 3.2rem;
+  max-width: 60ch;
+  color: var(--ink-deep);
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+}
+
+.tool-features {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+.tool-features li {
+  display: grid;
+  grid-template-columns: 17rem minmax(0, 1fr);
+  gap: 2.4rem;
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.tool-features p { margin: 0; color: var(--ink-soft); }
+
+.tool-feature-label {
+  display: block;
+  padding-top: 0.35rem;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.tool-specs { margin: 3.2rem 0 0; }
+.tool-specs div {
+  display: grid;
+  grid-template-columns: 17rem minmax(0, 1fr);
+  gap: 2.4rem;
+  padding: 0.8rem 0;
+}
+.tool-specs dt {
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding-top: 0.35rem;
+}
+.tool-specs dd { margin: 0; font-size: 1.6rem; }
+
+.tool-note {
+  margin: 2.4rem 0 0;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+/* Download panel */
+.tool-download {
+  position: sticky;
+  top: 9rem;
+  padding: 2.8rem;
+  border: 1px solid var(--rule-strong);
+  border-top: 3px solid var(--accent);
+}
+.tool-download-title {
+  margin: 0 0 2rem;
+  font-size: 2.4rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+}
+
+.tool-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.4rem;
+  list-style: none;
+  margin: 0 0 2.4rem;
+  padding: 0 0 1.4rem;
+  border-bottom: 1px solid var(--rule);
+}
+.tool-steps li {
+  white-space: nowrap;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.tool-steps li.is-current { color: var(--accent); }
+.tool-steps li.is-done { color: var(--ink-deep); }
+
+.tool-field { display: block; margin: 0 0 1.6rem; }
+.tool-field span {
+  display: block;
+  margin-bottom: 0.6rem;
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.tool-field input {
+  width: 100%;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--ink-deep);
+  font: inherit;
+  font-size: 1.6rem;
+  line-height: 1.4;
+  transition: border-color 0.18s ease;
+}
+.tool-field input:hover { border-color: var(--ink-faint); }
+.tool-field input:focus { outline: 2px solid var(--accent); outline-offset: -1px; border-color: var(--accent); }
+
+.tool-privacy {
+  margin: 0.4rem 0 2rem;
+  color: var(--ink-faint);
+  font-size: 1.35rem;
+  line-height: 1.55;
+}
+.tool-error {
+  margin: 0 0 1.6rem;
+  color: var(--accent);
+  font-size: 1.45rem;
+}
+
+.tool-btn {
+  display: inline-block;
+  padding: 1.25rem 2rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink-deep);
+  font-family: var(--font-mono);
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+}
+.tool-btn:hover { border-color: var(--accent); color: var(--accent); }
+.tool-btn-primary {
+  width: 100%;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+.tool-btn-primary:hover { background: transparent; color: var(--accent); }
+.tool-actions { display: grid; gap: 1rem; margin-top: 2.4rem; }
+.tool-actions .tool-btn { width: 100%; }
+
+.tool-support-lede { margin: 0 0 2rem; font-size: 1.6rem; line-height: 1.6; }
+
+.tool-upi {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);   /* QR above the text: the panel is narrow */
+  gap: 1.6rem;
+  justify-items: start;
+  padding: 2rem;
+  border: 1px solid var(--rule);
+}
+.tool-upi img {
+  display: block;
+  width: 16rem;
+  height: 16rem;
+  border: 1px solid var(--rule);
+  background: #ffffff;             /* QR codes need a light quiet zone, in dark mode too */
+}
+.tool-upi-id { margin: 0.6rem 0 1rem; color: var(--ink-soft); font-size: 1.4rem; line-height: 1.5; overflow-wrap: anywhere; }
+.tool-upi code, .tool-install code, .tool-thanks code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  color: var(--ink-deep);
+}
+.tool-upi-link { font-weight: 500; font-size: 1.5rem; }
+.tool-upi-link { color: var(--accent); }
+
+.tool-thanks { margin: 0 0 2rem; font-size: 1.6rem; }
+.tool-install {
+  margin: 0;
+  padding-left: 2rem;
+  color: var(--ink-soft);
+  font-size: 1.5rem;
+  line-height: 1.6;
+}
+.tool-install li { margin-bottom: 1.2rem; }
+
+@media (max-width: 900px) {
+  .tool-grid { grid-template-columns: minmax(0, 1fr); gap: 4rem; }
+  .tool-download { position: static; }
+}
+@media (max-width: 560px) {
+  .tool-features li, .tool-specs div { grid-template-columns: minmax(0, 1fr); gap: 0.6rem; }
+  .tool-lede { font-size: 1.9rem; }
+  .tool-download { padding: 2.2rem 1.8rem; }
+}
+
+/* Support amount chooser (tools.html step 2): four equal cells, the chosen one in accent */
+.tool-amounts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0 0 1.6rem;
+  border: 1px solid var(--rule-strong);
+}
+.tool-amounts button {
+  padding: 1.2rem 0.4rem;
+  border: 0;
+  border-left: 1px solid var(--rule-strong);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink-deep);
+  font-family: var(--font-mono);
+  font-size: 1.3rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.18s ease, background-color 0.18s ease;
+}
+.tool-amounts button:first-child { border-left: 0; }
+.tool-amounts button:hover { color: var(--accent); }
+.tool-amounts button[aria-checked="true"] { background: var(--accent); color: #ffffff; }
+.tool-btn:disabled,
+.tool-btn:disabled:hover {
+  border-color: var(--rule-strong);
+  background: transparent;
+  color: var(--ink-faint);
+  cursor: not-allowed;
+}

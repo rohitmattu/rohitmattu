@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Productivity Tools — Rohit Mattu</title>
+<meta name="description" content="Small tools Rohit Mattu builds for his own research workflow. Claude Desk: a macOS widget that shows what every Claude Code session is doing and nudges you when one needs you." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Claude Desk — Productivity Tools by Rohit Mattu" />
+<meta property="og:description" content="A macOS desktop widget that shows what every Claude Code session is doing, and nudges you the moment one needs you." />
+<meta property="og:image" content="https://rohitmattu.github.io/rohitmattu/images/tools/claude-desk-cover-1200.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Claude Desk — Productivity Tools by Rohit Mattu" />
+<meta name="twitter:description" content="A macOS widget that shows what every Claude Code session is doing, and nudges you when one needs you." />
+<meta name="twitter:image" content="https://rohitmattu.github.io/rohitmattu/images/tools/claude-desk-cover-1200.jpg" />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#101013" media="(prefers-color-scheme: dark)" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=63" />
+<script src="site.js?v=43"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">Rohit Mattu</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="tools.html"><span class="nav-long">Productivity </span>Tools</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle theme">☀</button>
+  </div>
+</header>
+
+<main class="page tools-page">
+
+  <header class="teaching-masthead" aria-labelledby="tools-title">
+    <div class="teaching-masthead-copy">
+      <h1 id="tools-title" data-intro="name">Productivity tools</h1>
+      <p class="teaching-deck" data-intro="links">Small tools I build for my own research workflow, shared for anyone who works the same way.</p>
+    </div>
+  </header>
+
+  <section class="teaching-section tool reveal" id="claude-desk" aria-labelledby="claude-desk-title">
+    <header class="teaching-section-head">
+      <h2 id="claude-desk-title">Claude Desk</h2>
+      <span>macOS app · v1.3 · Free</span>
+    </header>
+
+    <figure class="tool-cover">
+      <img src="images/tools/claude-desk-cover.jpg" width="2400" height="1260"
+           alt="Claude Desk on a Mac: a desktop widget lists Claude chats with live status and a to-do list, while a pixel Clawd types on a laptop in the menu bar next to the word Percolating." />
+    </figure>
+
+    <div class="tool-grid">
+      <div class="tool-copy">
+        <p class="tool-lede">I kept starting a long Claude Code task, opening YouTube, and forgetting it had finished twenty minutes ago. Claude Desk sits on your desktop, shows what every Claude session is doing, and taps you on the shoulder the moment one needs you.</p>
+
+        <ul class="tool-features">
+          <li>
+            <span class="tool-feature-label">Live status</span>
+            <p>Every Claude Code session on your Mac — desktop app or terminal — at a glance: working, waiting for you, or done.</p>
+          </li>
+          <li>
+            <span class="tool-feature-label">Pops up when it matters</span>
+            <p>When Claude asks a question or finishes, the widget jumps above every window, even full-screen video, with a soft chime. Do Not Disturb when you need it.</p>
+          </li>
+          <li>
+            <span class="tool-feature-label">To-dos and questions</span>
+            <p>Click a chat to see its to-do list, the question it is waiting on, and its latest reply. One click opens it in Claude.</p>
+          </li>
+          <li>
+            <span class="tool-feature-label">Clawd in the menu bar</span>
+            <p>A pixel Clawd types while Claude works, waves when it needs you, and naps when things are quiet — with Claude's own thinking words beside him.</p>
+          </li>
+          <li>
+            <span class="tool-feature-label">Light and private</span>
+            <p>About 2% CPU. It only reads files on your Mac and sends nothing anywhere.</p>
+          </li>
+        </ul>
+
+        <dl class="tool-specs">
+          <div><dt>Requires</dt><dd>macOS 14 Sonoma or later · Apple Silicon or Intel</dd></div>
+          <div><dt>Works with</dt><dd>Claude Code, in the Claude desktop app or the terminal</dd></div>
+          <div><dt>Size</dt><dd>1.3 MB disk image</dd></div>
+        </dl>
+        <p class="tool-note">Unofficial companion app. Not made by or affiliated with Anthropic. © 2026 Rohit Mattu.</p>
+      </div>
+
+      <!-- Download: details → optional support → download. Works without JavaScript too (plain link fallback). -->
+      <aside class="tool-download" id="download" aria-labelledby="download-title">
+        <h3 id="download-title" class="tool-download-title">Download Claude Desk</h3>
+
+        <noscript><p><a class="tool-btn tool-btn-primary" href="downloads/Claude-Desk-1.3.dmg" download>Download the .dmg</a></p></noscript>
+
+        <ol class="tool-steps" aria-label="Download steps">
+          <li data-step="1" class="is-current">01 · Details</li>
+          <li data-step="2">02 · Support</li>
+          <li data-step="3">03 · Install</li>
+        </ol>
+
+        <!-- Step 1 -->
+        <form class="tool-step" data-panel="1" id="tool-form" novalidate>
+          <label class="tool-field"><span>Name</span>
+            <input name="name" type="text" autocomplete="name" required /></label>
+          <label class="tool-field"><span>Email</span>
+            <input name="email" type="email" autocomplete="email" required /></label>
+          <label class="tool-field"><span>Organization</span>
+            <input name="org" type="text" autocomplete="organization" required /></label>
+          <p class="tool-privacy">Your details go to a private sheet only I can see, so I know who uses the tool and can tell you about updates. Never shared or sold.</p>
+          <p class="tool-error" role="alert" hidden></p>
+          <button class="tool-btn tool-btn-primary" type="submit">Continue →</button>
+        </form>
+
+        <!-- Step 2 -->
+        <div class="tool-step" data-panel="2" hidden>
+          <p class="tool-support-lede">Claude Desk is free. If it saves you time, you can support it with an amount of your choice — entirely optional.</p>
+          <div class="tool-amounts" role="radiogroup" aria-label="Support amount">
+            <button type="button" role="radio" aria-checked="false" data-amount="100">₹100</button>
+            <button type="button" role="radio" aria-checked="false" data-amount="200">₹200</button>
+            <button type="button" role="radio" aria-checked="false" data-amount="500">₹500</button>
+            <button type="button" role="radio" aria-checked="false" data-amount="1000">₹1,000</button>
+          </div>
+          <div class="tool-upi" hidden>
+            <img src="images/tools/upi-qr-100.svg" width="160" height="160" alt="" />
+            <div>
+              <span class="tool-feature-label">Scan with any UPI app</span>
+              <p class="tool-upi-id">Google Pay, PhonePe, Paytm · UPI ID <code>rksmattu1@oksbi</code></p>
+              <a class="tool-upi-link" href="#">Pay with UPI ↗</a>
+            </div>
+          </div>
+          <div class="tool-actions">
+            <button class="tool-btn tool-btn-primary" type="button" data-download="supported" disabled>I've paid — download</button>
+            <button class="tool-btn" type="button" data-download="free">Skip — download free</button>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="tool-step" data-panel="3" hidden>
+          <p class="tool-thanks">Thank you! Your download has started. <a href="downloads/Claude-Desk-1.3.dmg" download>Download again</a></p>
+          <ol class="tool-install">
+            <li>Open <code>Claude-Desk-1.3.dmg</code> and drag Claude Desk into Applications.</li>
+            <li>Open it. The first time, macOS says it can't verify the developer: go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong> (on macOS 14, right-click the app and choose Open). Only once.</li>
+            <li>Optional: in the widget's settings (the gear), turn on <strong>Open at Login</strong>.</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <span>© 2026 Rohit Mattu</span>
+  <span>Last updated December 2026</span>
+</footer>
+
+<script>
+/* Claude Desk download flow (page-specific, kept inline like the home page's globe).
+   Entries go to a Google Form (FORM below: its formResponse URL and each question's entry.<id>).
+   The support amount is the visitor's choice; nothing is preselected, and the download never depends on it. */
+(function () {
+  // Google Form "Claude Desk downloads" (owned by Rohit). Responses land in its Responses tab / linked Sheet.
+  var FORM = {
+    action: 'https://docs.google.com/forms/d/e/1FAIpQLSeWqJ16LiNjabZCAEzhv394GTbKu3bryXxrJnpUbLGLJuhmXA/formResponse',
+    name: 'entry.847086147',
+    email: 'entry.1491570839',
+    org: 'entry.1589630536',
+    support: 'entry.362472975'     // "₹200 (says paid)" or "none"
+  };
+  var DMG = 'downloads/Claude-Desk-1.3.dmg';
+
+  var box = document.getElementById('download');
+  if (!box) return;
+  var form = document.getElementById('tool-form');
+  var err = box.querySelector('.tool-error');
+  var details = null;
+
+  function show(step) {
+    box.querySelectorAll('[data-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-panel') !== String(step); });
+    box.querySelectorAll('.tool-steps li').forEach(function (li) {
+      var n = +li.getAttribute('data-step');
+      li.classList.toggle('is-current', n === step);
+      li.classList.toggle('is-done', n < step);
+    });
+    var first = box.querySelector('[data-panel="' + step + '"] input, [data-panel="' + step + '"] button');
+    if (step > 1 && first) first.focus({ preventScroll: true });
+  }
+
+  // Post to Google Forms through a hidden iframe (no page change, works on any static host).
+  function record(extra) {
+    if (!FORM.action || !details) return;
+    var frame = document.getElementById('tool-sink');
+    if (!frame) {
+      frame = document.createElement('iframe');
+      frame.name = frame.id = 'tool-sink';
+      frame.hidden = true;
+      document.body.appendChild(frame);
+    }
+    var f = document.createElement('form');
+    f.method = 'POST'; f.action = FORM.action; f.target = 'tool-sink'; f.hidden = true;
+    var values = { name: details.name, email: details.email, org: details.org, support: extra };
+    Object.keys(values).forEach(function (k) {
+      if (!FORM[k] || values[k] == null) return;
+      var i = document.createElement('input');
+      i.type = 'hidden'; i.name = FORM[k]; i.value = values[k];
+      f.appendChild(i);
+    });
+    document.body.appendChild(f);
+    f.submit();
+    setTimeout(function () { f.remove(); }, 4000);
+  }
+
+  // Remember details on this browser, so a returning visitor doesn't retype them.
+  try {
+    var saved = JSON.parse(localStorage.getItem('claudeDeskDetails') || 'null');
+    if (saved) ['name', 'email', 'org'].forEach(function (k) { if (saved[k]) form.elements[k].value = saved[k]; });
+  } catch (e) {}
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = {
+      name: form.elements.name.value.trim(),
+      email: form.elements.email.value.trim(),
+      org: form.elements.org.value.trim()
+    };
+    var bad = !v.name ? 'name' : !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email) ? 'email' : !v.org ? 'org' : null;
+    if (bad) {
+      err.textContent = bad === 'email' ? 'Please enter a valid email address.' : 'Please fill in your ' + (bad === 'org' ? 'organization' : 'name') + '.';
+      err.hidden = false;
+      form.elements[bad].focus();
+      return;
+    }
+    err.hidden = true;
+    details = v;
+    try { localStorage.setItem('claudeDeskDetails', JSON.stringify(v)); } catch (e2) {}
+    show(2);
+  });
+
+  // Amount choice: shows the matching UPI QR and pay link; nothing is chosen until the visitor picks.
+  var amount = null;
+  var upi = box.querySelector('.tool-upi');
+  var paid = box.querySelector('[data-download="supported"]');
+  box.querySelectorAll('[data-amount]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      amount = btn.getAttribute('data-amount');
+      box.querySelectorAll('[data-amount]').forEach(function (o) { o.setAttribute('aria-checked', String(o === btn)); });
+      var label = '₹' + Number(amount).toLocaleString('en-IN');
+      var img = upi.querySelector('img');
+      img.src = 'images/tools/upi-qr-' + amount + '.svg';
+      img.alt = 'UPI QR code: pay ' + label + ' to rksmattu1@oksbi';
+      var link = upi.querySelector('.tool-upi-link');
+      link.href = 'upi://pay?pa=rksmattu1@oksbi&pn=Rohit%20Mattu&am=' + amount + '&cu=INR&tn=Claude%20Desk';
+      link.textContent = 'Pay ' + label + ' with UPI ↗';
+      upi.hidden = false;
+      paid.disabled = false;
+    });
+  });
+
+  box.querySelectorAll('[data-download]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var supported = b.getAttribute('data-download') === 'supported' && amount;
+      record(supported ? '₹' + amount + ' (says paid)' : 'none');
+      var a = document.createElement('a');
+      a.href = DMG; a.download = ''; document.body.appendChild(a); a.click(); a.remove();
+      show(3);
+    });
+  });
+
+  show(1);
+})();
+</script>
+
+</body>
+</html>
