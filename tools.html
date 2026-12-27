@@ -54,7 +54,7 @@
     <span id="claude-desk"></span><!-- old links to tools.html#claude-desk still land here -->
     <header class="teaching-section-head">
       <h2 id="thinkestra-title">Thinkestra</h2>
-      <span>macOS app · v2.2 · Free</span>
+      <span>macOS app · v2.2.1 · Free</span>
     </header>
 
     <div class="tool-hero">
@@ -142,7 +142,7 @@
           <details open><summary>Is it really free?</summary><p>Yes. There is no trial and nothing to unlock. You can chip in if it saves you time, and you can skip that just as easily.</p></details>
           <details><summary>Do you need all three agents?</summary><p>One is enough. Thinkestra leaves out the agents you don't have, and you can switch off the ones you don't want to see.</p></details>
           <details><summary>Does it send your chats anywhere?</summary><p>No. It reads the chat files that your agents already keep on your Mac, shows you what matters, and sends nothing.</p></details>
-          <details><summary>How reliable are the alerts?</summary><p>Questions and finished work are read straight from each agent's own records. Approvals are harder. Codex doesn't record that it is waiting for one, so Thinkestra works that out and can sometimes be wrong. In the Claude desktop app, permission prompts are only noticed if you use status bar hooks. In the terminal they are noticed without any.</p></details>
+          <details><summary>How reliable are the alerts?</summary><p>Questions, finished work and Claude's permission requests are read straight from each agent's own records. One exception: Codex doesn't record that it is waiting for an approval, so Thinkestra works that out and can sometimes be wrong. Keep your agents up to date, because older versions may record less.</p></details>
           <details><summary>Does it open the exact chat?</summary><p>In the Claude and Codex apps, yes. For Claude Code in a terminal, it brings that terminal to the front if it can be found. Antigravity has no link to a single chat, so its button opens the app.</p></details>
           <details><summary>Why does macOS show a warning the first time?</summary><p>Because this build is not notarized by Apple. You approve it once under System Settings → Privacy &amp; Security → Open Anyway.</p></details>
           <details><summary>What happened to Claude Desk?</summary><p>It grew up. Thinkestra replaces it, keeps your settings the first time you open it, and adds Codex and Antigravity.</p></details>
@@ -164,7 +164,7 @@
         <h3 id="download-title" class="tool-download-title">Get Thinkestra free</h3>
         <p class="tool-download-sub">Three short steps.</p>
 
-        <noscript><p><a class="tool-btn tool-btn-primary" href="downloads/Thinkestra-2.2.dmg" download>Download the .dmg</a></p></noscript>
+        <noscript><p><a class="tool-btn tool-btn-primary" href="downloads/Thinkestra-2.2.1.dmg" download>Download the .dmg</a></p></noscript>
 
         <ol class="tool-steps" aria-label="Download steps">
           <li data-step="1" class="is-current" aria-current="step">01 · Details</li>
@@ -210,9 +210,9 @@
 
         <!-- Step 3 -->
         <div class="tool-step" data-panel="3" hidden>
-          <p class="tool-thanks" tabindex="-1">Thank you! Your download has started. <a href="downloads/Thinkestra-2.2.dmg" download>Download again</a></p>
+          <p class="tool-thanks" tabindex="-1">Thank you! Your download has started. <a href="downloads/Thinkestra-2.2.1.dmg" download>Download again</a></p>
           <ol class="tool-install">
-            <li>Open <code>Thinkestra-2.2.dmg</code> and drag Thinkestra into Applications.</li>
+            <li>Open <code>Thinkestra-2.2.1.dmg</code> and drag Thinkestra into Applications.</li>
             <li>Open it from Applications. The first time, macOS may say it can't check the app for malicious software. Click <strong>Done</strong>, go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>. On macOS 14, Control-click the app, choose Open, then Open again.</li>
             <li>Optional: in the widget's settings (the gear), turn on <strong>Open at Login</strong>.</li>
           </ol>
@@ -241,7 +241,7 @@
     org: 'entry.1589630536',
     support: 'entry.362472975'     // "₹200 (says paid)" or "none"
   };
-  var DMG = 'downloads/Thinkestra-2.2.dmg';
+  var DMG = 'downloads/Thinkestra-2.2.1.dmg';
 
   var box = document.getElementById('download');
   if (!box) return;
