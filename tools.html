@@ -4,15 +4,18 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Productivity Tools | Rohit Mattu</title>
-<meta name="description" content="Claude Desk: a free macOS widget that shows what every Claude Code session is doing and nudges you the moment one needs you. Stop losing time to the tab you switched to while Claude worked." />
+<meta name="description" content="Thinkestra: a free macOS widget that shows what Claude, Codex and Antigravity are doing, and calls you the moment one needs you. Your coding agents, in concert." />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Claude Desk: Productivity Tools by Rohit Mattu" />
-<meta property="og:description" content="A macOS desktop widget that shows what every Claude Code session is doing, and nudges you the moment one needs you." />
-<meta property="og:image" content="https://rohitmattu.github.io/rohitmattu/images/tools/claude-desk-cover-1200.jpg?v=3" />
+<meta property="og:title" content="Thinkestra: your coding agents, in concert" />
+<meta property="og:description" content="A free macOS widget that shows what Claude, Codex and Antigravity are doing, and calls you the moment one needs you." />
+<meta property="og:url" content="https://rohitmattu.github.io/rohitmattu/tools.html" />
+<meta property="og:image" content="https://rohitmattu.github.io/rohitmattu/images/tools/thinkestra-cover-1200.jpg?v=1" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Claude Desk: Productivity Tools by Rohit Mattu" />
-<meta name="twitter:description" content="A macOS widget that shows what every Claude Code session is doing, and nudges you when one needs you." />
-<meta name="twitter:image" content="https://rohitmattu.github.io/rohitmattu/images/tools/claude-desk-cover-1200.jpg?v=3" />
+<meta name="twitter:title" content="Thinkestra: your coding agents, in concert" />
+<meta name="twitter:description" content="A free macOS widget that shows what Claude, Codex and Antigravity are doing, and calls you the moment one needs you." />
+<meta name="twitter:image" content="https://rohitmattu.github.io/rohitmattu/images/tools/thinkestra-cover-1200.jpg?v=1" />
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#101013" media="(prefers-color-scheme: dark)" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3" />
@@ -20,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=71" />
+<link rel="stylesheet" href="styles.css?v=72" />
 <script src="site.js?v=46"></script>
 </head>
 <body>
@@ -47,73 +50,124 @@
     </div>
   </header>
 
-  <section class="teaching-section tool reveal" id="claude-desk" aria-labelledby="claude-desk-title">
+  <section class="teaching-section tool" id="thinkestra" aria-labelledby="thinkestra-title">
+    <span id="claude-desk"></span><!-- old links to tools.html#claude-desk still land here -->
     <header class="teaching-section-head">
-      <h2 id="claude-desk-title">Claude Desk</h2>
-      <span>macOS app · v1.5 · Free</span>
+      <h2 id="thinkestra-title">Thinkestra</h2>
+      <span>macOS app · v2.2 · Free</span>
     </header>
 
+    <div class="tool-hero">
+      <picture>
+        <source srcset="images/tools/thinkestra-icon.webp?v=1" type="image/webp" />
+        <img class="tool-icon" src="images/tools/thinkestra-icon.png?v=1" width="512" height="512" alt="The Thinkestra app icon: a pixel robot arm on a round base in a sunny meadow, holding a pistol." />
+      </picture>
+      <div>
+        <h3 class="tool-headline">Your coding agents, in concert.</h3>
+        <p class="tool-lede">Many of us hand a long task to Claude, Codex or Antigravity, open YouTube “for a minute”, and come back twenty minutes after the work was done. Or worse, after it sat waiting on a question. <strong>Thinkestra ends the drift.</strong> One small widget shows what every agent is doing, and calls you the moment one needs you.</p>
+        <div class="tool-cta">
+          <a class="tool-btn tool-btn-primary" href="#download">Download free →</a>
+          <span>macOS 14 or later · Apple Silicon &amp; Intel · 2.5 MB</span>
+        </div>
+      </div>
+    </div>
+
     <figure class="tool-cover">
-      <video class="tool-showcase" autoplay muted loop playsinline preload="auto" width="1600" height="840"
-             poster="images/tools/claude-desk-showcase-poster.jpg?v=4"
-             aria-label="Claude Desk in action: live status of every Claude chat, an alert that rises above a full-screen video when Claude asks a question, a to-do list ticking off, Clawd typing in the menu bar beside Claude's thinking words, and a finished chat opened in one click.">
-        <source src="images/tools/claude-desk-showcase.mp4?v=4" type="video/mp4" />
-        <img src="images/tools/claude-desk-cover.jpg?v=3" width="2400" height="1260"
-             alt="Claude Desk on a Mac: a desktop widget lists Claude chats with live status and a to-do list, while a pixel Clawd types in the menu bar." />
+      <video class="tool-showcase" controls muted loop playsinline preload="none" width="1920" height="1008"
+             poster="images/tools/thinkestra-showcase-poster.jpg?v=1"
+             aria-label="Thinkestra in action, in a pixel meadow. The widget shows Claude, Codex and Antigravity at work. Codex asks a question and the widget rises above a video. A to-do list ticks itself off. Agents are switched off until only Codex is left. The menu bar robot changes the colour of its light. A finished chat is opened with one click.">
+        <source src="images/tools/thinkestra-showcase.mp4?v=1" type="video/mp4" />
+        <a href="images/tools/thinkestra-showcase.mp4?v=1">Watch the Thinkestra video</a>
       </video>
+      <button class="tool-pause" type="button" hidden>Pause</button>
     </figure>
+
+    <!-- An example, not a measurement. Widths are minutes out of 52. -->
+    <figure class="tool-drift reveal" aria-labelledby="drift-title">
+      <h3 id="drift-title" class="tool-h3">Same task. Half an hour back.</h3>
+      <div class="drift-row">
+        <span class="drift-name">On its own</span>
+        <div class="drift-bar" role="img" aria-label="Working 6 minutes, waiting for an answer 18, working 14, done but unnoticed 14.">
+          <span class="is-work" style="flex-grow:6"></span><span class="is-wait" style="flex-grow:18"><b>Waiting for an answer</b></span><span class="is-work" style="flex-grow:14"><b>Working</b></span><span class="is-idle" style="flex-grow:14"><b>Done, unnoticed</b></span>
+        </div>
+        <span class="drift-time">52 min</span>
+      </div>
+      <div class="drift-row">
+        <span class="drift-name">With Thinkestra</span>
+        <div class="drift-bar" role="img" aria-label="Working 6 minutes, waiting 1, working 14, then 31 minutes are yours again.">
+          <span class="is-work" style="flex-grow:6"></span><span class="is-wait" style="flex-grow:1"></span><span class="is-work" style="flex-grow:14"><b>Working</b></span><span class="is-saved" style="flex-grow:31"><b>Yours again</b></span>
+        </div>
+        <span class="drift-time">21 min</span>
+      </div>
+      <figcaption>An example, not a measurement: a 20 minute task that stops once to ask a question.</figcaption>
+    </figure>
+
+    <ul class="tool-cards">
+      <li class="reveal">
+        <img src="images/tools/thinkestra-agents.webp?v=1" width="1200" height="900" loading="lazy" alt="Claude, Codex and Antigravity as three characters on the grass. Codex raises a bubble that says: Quick question!" />
+        <h3>Three agents, one stage</h3>
+        <p>Claude, Codex and Antigravity each get their own character and colour. Working, waiting or done: one look tells you.</p>
+      </li>
+      <li class="reveal">
+        <img src="images/tools/thinkestra-alert.webp?v=1" width="1200" height="900" loading="lazy" alt="The widget with an amber edge in front of a cat video, showing a question from Codex with three options." />
+        <h3>It finds you, wherever you drift</h3>
+        <p>When an agent has a question or finishes, the widget rises above every window, even full-screen video, with a soft chime. Need quiet? Switch on Do Not Disturb in its settings.</p>
+      </li>
+      <li class="reveal">
+        <img src="images/tools/thinkestra-plan.webp?v=1" width="1200" height="900" loading="lazy" alt="An open chat with its to-do list, three of five steps ticked off, and a button that says Open in Claude." />
+        <h3>The whole plan, one click away</h3>
+        <p>Open a chat to see its to-do list, the question it is waiting on and its latest reply. One more click takes you back to work.</p>
+      </li>
+      <li class="reveal">
+        <img src="images/tools/thinkestra-choose.webp?v=1" width="1200" height="900" loading="lazy" alt="Choose your agents: a switch each for Claude, Codex and Antigravity. Antigravity is off." />
+        <h3>Pick your players</h3>
+        <p>Only use Codex? Then only see Codex. Switch any agent on or off, and the widget shrinks to what you need.</p>
+      </li>
+      <li class="reveal">
+        <img src="images/tools/thinkestra-menubar.webp?v=1" width="1200" height="900" loading="lazy" alt="The menu bar robot in four states: a blue light for working, amber for needs you, green for finished, and faded for resting." />
+        <h3>One little light says it all</h3>
+        <p>A tiny robot sits in your menu bar. Blue means working, amber means you are needed, green means done. Playful words keep it company while your agents think.</p>
+      </li>
+      <li class="reveal">
+        <img src="images/tools/thinkestra-private.webp?v=1" width="1200" height="900" loading="lazy" alt="The robot next to a golden padlock, saying: Your chats stay here." />
+        <h3>Light, private and local</h3>
+        <p>It only reads files on your Mac and sends nothing anywhere: no account, no tracking. It also slows itself down when other windows cover it.</p>
+      </li>
+    </ul>
 
     <div class="tool-grid">
       <div class="tool-copy">
-        <p class="tool-lede">Many of us start a long Claude Code task, switch to YouTube “for a minute”, and come back twenty minutes after it finished. Or worse, after it sat waiting on a question. <strong>Claude Desk ends the drift.</strong> It lives quietly on your desktop, shows what every Claude session is doing, and taps you on the shoulder the moment one needs you.</p>
-
-        <p class="tool-origin">Claude Desk is a by-product of vibe coding. Rohit built it to sharpen his own workflow, then found it too useful not to share with the world.</p>
-
-        <div class="tool-cta">
-          <a class="tool-btn tool-btn-primary" href="#download">Download free →</a>
-          <span>macOS 14+ · Apple Silicon &amp; Intel · 1.3 MB</span>
+        <h3 class="tool-h3">Good questions</h3>
+        <div class="tool-faq">
+          <details open><summary>Is it really free?</summary><p>Yes. There is no trial and nothing to unlock. You can chip in if it saves you time, and you can skip that just as easily.</p></details>
+          <details><summary>Do you need all three agents?</summary><p>One is enough. Thinkestra leaves out the agents you don't have, and you can switch off the ones you don't want to see.</p></details>
+          <details><summary>Does it send your chats anywhere?</summary><p>No. It reads the chat files that your agents already keep on your Mac, shows you what matters, and sends nothing.</p></details>
+          <details><summary>How reliable are the alerts?</summary><p>Questions and finished work are read straight from each agent's own records. Approvals are harder. Codex doesn't record that it is waiting for one, so Thinkestra works that out and can sometimes be wrong. In the Claude desktop app, permission prompts are only noticed if you use status bar hooks. In the terminal they are noticed without any.</p></details>
+          <details><summary>Does it open the exact chat?</summary><p>In the Claude and Codex apps, yes. For Claude Code in a terminal, it brings that terminal to the front if it can be found. Antigravity has no link to a single chat, so its button opens the app.</p></details>
+          <details><summary>Why does macOS show a warning the first time?</summary><p>Because this build is not notarized by Apple. You approve it once under System Settings → Privacy &amp; Security → Open Anyway.</p></details>
+          <details><summary>What happened to Claude Desk?</summary><p>It grew up. Thinkestra replaces it, keeps your settings the first time you open it, and adds Codex and Antigravity.</p></details>
         </div>
 
-        <ul class="tool-features">
-          <li>
-            <span class="tool-feature-label">Every session at a glance</span>
-            <p>Working, waiting on you, or done: every Claude Code session on your Mac, in the desktop app or the terminal, live in one calm panel.</p>
-          </li>
-          <li>
-            <span class="tool-feature-label">Never miss the moment</span>
-            <p>The second Claude asks a question or wraps up, Claude Desk rises above every window, even full-screen video, with a gentle chime. Deep-focus time? Switch on Do Not Disturb.</p>
-          </li>
-          <li>
-            <span class="tool-feature-label">Context without the tab-hopping</span>
-            <p>Click any chat to see its to-do list, the question it is waiting on, and its latest reply. One click takes you straight back into the conversation.</p>
-          </li>
-          <li>
-            <span class="tool-feature-label">A companion, not a dashboard</span>
-            <p>A pixel Clawd in your menu bar types while Claude works, waves when it needs you, and naps when things are quiet, with Claude's own playful thinking words beside him.</p>
-          </li>
-          <li>
-            <span class="tool-feature-label">Light, private and local</span>
-            <p>Around 2% CPU. It reads only files on your Mac and sends nothing anywhere: no accounts, no tracking.</p>
-          </li>
-        </ul>
+        <p class="tool-origin">Thinkestra is a by-product of vibe coding. Rohit built it to sharpen his own workflow, then found it too useful not to share with the world.</p>
 
         <dl class="tool-specs">
           <div><dt>Requires</dt><dd>macOS 14 Sonoma or later · Apple Silicon or Intel</dd></div>
-          <div><dt>Works with</dt><dd>Claude Code, in the Claude desktop app or the terminal</dd></div>
-          <div><dt>Size</dt><dd>1.3 MB disk image</dd></div>
+          <div><dt>Works with</dt><dd>Claude Code (app or terminal), OpenAI Codex, Google Antigravity</dd></div>
+          <div><dt>Size</dt><dd>2.5 MB disk image</dd></div>
         </dl>
-        <p class="tool-note">Unofficial companion app. Not made by or affiliated with Anthropic. © 2026 Rohit Mattu.</p>
+        <p class="tool-note">Unofficial companion app. Not made by or affiliated with Anthropic, OpenAI or Google. Their names and marks belong to them. © 2026 Rohit Mattu.</p>
       </div>
 
       <!-- Download: details → optional support → download. Works without JavaScript too (plain link fallback). -->
       <aside class="tool-download" id="download" aria-labelledby="download-title">
-        <h3 id="download-title" class="tool-download-title">Get Claude Desk free</h3>
-        <p class="tool-download-sub">Set up in under a minute.</p>
+        <img class="tool-download-icon" src="images/tools/thinkestra-icon.webp?v=1" width="64" height="64" alt="" />
+        <h3 id="download-title" class="tool-download-title">Get Thinkestra free</h3>
+        <p class="tool-download-sub">Three short steps.</p>
 
-        <noscript><p><a class="tool-btn tool-btn-primary" href="downloads/Claude-Desk-1.5.dmg" download>Download the .dmg</a></p></noscript>
+        <noscript><p><a class="tool-btn tool-btn-primary" href="downloads/Thinkestra-2.2.dmg" download>Download the .dmg</a></p></noscript>
 
         <ol class="tool-steps" aria-label="Download steps">
-          <li data-step="1" class="is-current">01 · Details</li>
+          <li data-step="1" class="is-current" aria-current="step">01 · Details</li>
           <li data-step="2">02 · Support</li>
           <li data-step="3">03 · Install</li>
         </ol>
@@ -126,26 +180,26 @@
             <input name="email" type="email" autocomplete="email" required /></label>
           <label class="tool-field"><span>Organization</span>
             <input name="org" type="text" autocomplete="organization" required /></label>
-          <p class="tool-privacy">Used only to share Claude Desk updates. Never shared, never sold.</p>
+          <p class="tool-privacy">Saved in a private Google Form together with your support choice, and used only for Thinkestra updates. Never sold.</p>
           <p class="tool-error" role="alert" hidden></p>
           <button class="tool-btn tool-btn-primary" type="submit">Continue →</button>
         </form>
 
         <!-- Step 2 -->
         <div class="tool-step" data-panel="2" hidden>
-          <p class="tool-support-lede">Claude Desk is free. If it gives you back even one lost hour, chip in whatever feels right. It keeps the updates coming. Entirely optional.</p>
-          <div class="tool-amounts" role="radiogroup" aria-label="Support amount">
-            <button type="button" role="radio" aria-checked="false" data-amount="100">₹100</button>
-            <button type="button" role="radio" aria-checked="false" data-amount="200">₹200</button>
-            <button type="button" role="radio" aria-checked="false" data-amount="500">₹500</button>
-            <button type="button" role="radio" aria-checked="false" data-amount="1000">₹1,000</button>
+          <p class="tool-support-lede">Thinkestra is free. If it gives you back even one lost hour, chip in whatever feels right. It keeps the updates coming. Entirely optional.</p>
+          <div class="tool-amounts" role="group" aria-label="Support amount">
+            <button type="button" aria-pressed="false" data-amount="100">₹100</button>
+            <button type="button" aria-pressed="false" data-amount="200">₹200</button>
+            <button type="button" aria-pressed="false" data-amount="500">₹500</button>
+            <button type="button" aria-pressed="false" data-amount="1000">₹1,000</button>
           </div>
           <div class="tool-upi" hidden>
-            <img src="images/tools/upi-qr-100.svg" width="160" height="160" alt="" />
+            <img width="160" height="160" alt="" />
             <div>
               <span class="tool-feature-label">Scan with any UPI app</span>
               <p class="tool-upi-id">Google Pay, PhonePe, Paytm · UPI ID <code>rksmattu1@oksbi</code></p>
-              <a class="tool-upi-link" href="#">Pay with UPI ↗</a>
+              <a class="tool-upi-link">Pay with UPI ↗</a>
             </div>
           </div>
           <div class="tool-actions">
@@ -156,10 +210,10 @@
 
         <!-- Step 3 -->
         <div class="tool-step" data-panel="3" hidden>
-          <p class="tool-thanks">Thank you! Your download has started. <a href="downloads/Claude-Desk-1.5.dmg" download>Download again</a></p>
+          <p class="tool-thanks" tabindex="-1">Thank you! Your download has started. <a href="downloads/Thinkestra-2.2.dmg" download>Download again</a></p>
           <ol class="tool-install">
-            <li>Open <code>Claude-Desk-1.5.dmg</code> and drag Claude Desk into Applications.</li>
-            <li>Open it. The first time, macOS says it can't verify the developer: go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong> (on macOS 14, right-click the app and choose Open). Only once.</li>
+            <li>Open <code>Thinkestra-2.2.dmg</code> and drag Thinkestra into Applications.</li>
+            <li>Open it from Applications. The first time, macOS may say it can't check the app for malicious software. Click <strong>Done</strong>, go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>. On macOS 14, Control-click the app, choose Open, then Open again.</li>
             <li>Optional: in the widget's settings (the gear), turn on <strong>Open at Login</strong>.</li>
           </ol>
         </div>
@@ -175,11 +229,11 @@
 </footer>
 
 <script>
-/* Claude Desk download flow (page-specific, kept inline like the home page's globe).
+/* Thinkestra download flow (page-specific, kept inline like the home page's globe).
    Entries go to a Google Form (FORM below: its formResponse URL and each question's entry.<id>).
    The support amount is the visitor's choice; nothing is preselected, and the download never depends on it. */
 (function () {
-  // Google Form "Claude Desk downloads" (owned by Rohit). Responses land in its Responses tab / linked Sheet.
+  // Google Form "Claude Desk downloads" (owned by Rohit, kept from the app's earlier name). Responses land in its Responses tab / linked Sheet.
   var FORM = {
     action: 'https://docs.google.com/forms/d/e/1FAIpQLSeWqJ16LiNjabZCAEzhv394GTbKu3bryXxrJnpUbLGLJuhmXA/formResponse',
     name: 'entry.847086147',
@@ -187,7 +241,7 @@
     org: 'entry.1589630536',
     support: 'entry.362472975'     // "₹200 (says paid)" or "none"
   };
-  var DMG = 'downloads/Claude-Desk-1.5.dmg';
+  var DMG = 'downloads/Thinkestra-2.2.dmg';
 
   var box = document.getElementById('download');
   if (!box) return;
@@ -201,8 +255,9 @@
       var n = +li.getAttribute('data-step');
       li.classList.toggle('is-current', n === step);
       li.classList.toggle('is-done', n < step);
+      if (n === step) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current');
     });
-    var first = box.querySelector('[data-panel="' + step + '"] input, [data-panel="' + step + '"] button');
+    var first = box.querySelector('[data-panel="' + step + '"] input, [data-panel="' + step + '"] button, [data-panel="' + step + '"] .tool-thanks');
     if (step > 1 && first) first.focus({ preventScroll: true });
   }
 
@@ -232,7 +287,7 @@
 
   // Remember details on this browser, so a returning visitor doesn't retype them.
   try {
-    var saved = JSON.parse(localStorage.getItem('claudeDeskDetails') || 'null');
+    var saved = JSON.parse(localStorage.getItem('thinkestraDetails') || localStorage.getItem('claudeDeskDetails') || 'null');
     if (saved) ['name', 'email', 'org'].forEach(function (k) { if (saved[k]) form.elements[k].value = saved[k]; });
   } catch (e) {}
 
@@ -252,7 +307,7 @@
     }
     err.hidden = true;
     details = v;
-    try { localStorage.setItem('claudeDeskDetails', JSON.stringify(v)); } catch (e2) {}
+    try { localStorage.setItem('thinkestraDetails', JSON.stringify(v)); } catch (e2) {}
     show(2);
   });
 
@@ -263,13 +318,13 @@
   box.querySelectorAll('[data-amount]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       amount = btn.getAttribute('data-amount');
-      box.querySelectorAll('[data-amount]').forEach(function (o) { o.setAttribute('aria-checked', String(o === btn)); });
+      box.querySelectorAll('[data-amount]').forEach(function (o) { o.setAttribute('aria-pressed', String(o === btn)); });
       var label = '₹' + Number(amount).toLocaleString('en-IN');
       var img = upi.querySelector('img');
-      img.src = 'images/tools/upi-qr-' + amount + '.svg';
+      img.src = 'images/tools/upi-qr-' + amount + '.svg?v=2';
       img.alt = 'UPI QR code: pay ' + label + ' to rksmattu1@oksbi';
       var link = upi.querySelector('.tool-upi-link');
-      link.href = 'upi://pay?pa=rksmattu1@oksbi&pn=Rohit%20Mattu&am=' + amount + '&cu=INR&tn=Claude%20Desk';
+      link.href = 'upi://pay?pa=rksmattu1@oksbi&pn=Rohit%20Mattu&am=' + amount + '&cu=INR&tn=Thinkestra';
       link.textContent = 'Pay ' + label + ' with UPI ↗';
       upi.hidden = false;
       paid.disabled = false;
@@ -280,8 +335,8 @@
     b.addEventListener('click', function () {
       var supported = b.getAttribute('data-download') === 'supported' && amount;
       record(supported ? '₹' + amount + ' (says paid)' : 'none');
-      if (window.gtag) gtag('event', 'claude_desk_download', { support: supported ? 'INR ' + amount : 'none' });
-      if (window.goatcounter && window.goatcounter.count) goatcounter.count({ path: 'claude-desk-download', title: 'Claude Desk download', event: true });
+      if (window.gtag) gtag('event', 'thinkestra_download', { support: supported ? 'INR ' + amount : 'none' });
+      if (window.goatcounter && window.goatcounter.count) goatcounter.count({ path: 'thinkestra-download', title: 'Thinkestra download', event: true });
       var a = document.createElement('a');
       a.href = DMG; a.download = ''; document.body.appendChild(a); a.click(); a.remove();
       show(3);
@@ -291,14 +346,22 @@
   show(1);
 })();
 
-/* Showcase video: respect "reduce motion" (show the still poster instead of the loop). */
+/* Showcase video: plays by itself once it is in view, unless the visitor prefers less motion. Can always be paused.
+   Without this script it simply shows the browser's own controls. */
 (function () {
-  var v = document.querySelector('.tool-showcase');
-  if (!v || !window.matchMedia) return;
-  var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-  function apply() { if (mq.matches) { v.pause(); v.removeAttribute('autoplay'); } else { v.play().catch(function () {}); } }
-  apply();
-  if (mq.addEventListener) mq.addEventListener('change', apply);
+  var v = document.querySelector('.tool-showcase'), b = document.querySelector('.tool-pause');
+  if (!v || !b) return;
+  var less = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var wanted = !less;                       // what the visitor wants; scrolling away only rests it
+  function play() { v.muted = true; var p = v.play(); if (p) p.catch(function () {}); }
+  function label() { b.textContent = v.paused ? 'Play' : 'Pause'; b.setAttribute('aria-label', (v.paused ? 'Play' : 'Pause') + ' the video'); }
+  v.controls = false; b.hidden = false; label();
+  v.addEventListener('play', label); v.addEventListener('pause', label);
+  b.addEventListener('click', function () { wanted = v.paused; if (wanted) play(); else v.pause(); });
+  if (!('IntersectionObserver' in window)) { if (wanted) play(); return; }
+  new IntersectionObserver(function (e) {
+    if (e[e.length - 1].isIntersecting) { if (wanted) play(); } else v.pause();
+  }, { rootMargin: '200px 0px' }).observe(v);
 })();
 </script>
 
