@@ -256,6 +256,18 @@ main a:hover {
 }
 .hero-name .dot { color: var(--accent); }
 
+/* One sentence that says it all, between the name and the role */
+.hero-line {
+  margin: -0.8rem 0 2.8rem;
+  color: var(--ink-deep);
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 3.1vw, 3.2rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.018em;
+  text-wrap: balance;
+}
+
 .hero-sub h1 {
   font-size: clamp(3.6rem, 5.5vw, 5rem);
   font-weight: 600;
@@ -313,6 +325,7 @@ html[data-theme="dark"] .headshot { filter: brightness(0.92); }
     padding-bottom: 2.4rem;
   }
   .hero-name { margin-bottom: 2.2rem; }
+  .hero-line { margin: -0.4rem 0 2.2rem; }
   .hero .affil { font-size: 1.8rem; margin-bottom: 2.4rem; }
   .hero-links { gap: 0.8rem 2.2rem; }
   .headshot-frame { margin-top: 0; }
